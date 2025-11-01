@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Test API Users</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- BARRE DE NAVIGATION -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <ul class="nav-links">
+                <a href="test_users.html" class="active">Créer</a></li>
+                <a href="modifier.html">Modifier</a></li>
+                <a href="supprimer.html">Supprimer</a></li>
+                <a href="listeUtilisateur.html">Liste des utilisateurs</a></li>
+            </ul>
+        </div>
+    </nav>
+    <main class="container">
+        <h1>Supprimer un utilisateur</h1>
+
+        <form id="deleteForm">
+            <label for="deleteId">ID de l'utilisateur à supprimer :</label>
+            <input type="text" id="deleteId" name="deleteId" required />
+
+            <button type="submit" class="btn-delete">Supprimer</button>
+        </form>
+
+        <div id="deleteMessage"></div>
+    </main>
+
+
+    <script src="/js/test_users.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Test API Users</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+      <!-- BARRE DE NAVIGATION -->
+  <nav class="navbar">
+    <div class="nav-container">
+      <ul class="nav-links">
+        <a href="test_users.html" class="active">Créer</a></li>
+        <a href="modifier.html">Modifier</a></li>
+        <a href="supprimer.html">Supprimer</a></li>
+        <a href="listeUtilisateur.html">Liste des utilisateurs</a></li>
+      </ul>
+    </div>
+  </nav>
+    <h1>Modifier un utilisateur</h1>
+
+  <!-- FORMULAIRE MODIFICATION -->
+  <form id="Update">
+    <label for="id">ID de l'utilisateur :</label>
+    <input type="number" id="majid" required placeholder="Ex: 212">
+
+    <label for="nom">Nom :</label>
+    <input type="text" id="majnom" required placeholder="Nouveau nom">
+
+    <label for="prenom">Prénom :</label>
+    <input type="text" id="majprenom" required placeholder="Nouveau prénom">
+
+    <label for="email">Email :</label>
+    <input type="email" id="majemail" required placeholder="exemple@mail.com">
+
+    <button type="submit">Mettre à jour</button>
+  </form>
+
+  <script src="/js/test_users.js"></script>
+</body>
+</html>
